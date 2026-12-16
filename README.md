@@ -8,7 +8,8 @@ A static, dependency-free site (HTML, CSS and a little vanilla JS). It follows t
 
 | Path | Purpose |
 | --- | --- |
-| `index.html` | One-page site: hero, intro, approach, quote, services, industries, leadership, principles, contact |
+| `index.html` | English one-page site: hero, intro, approach, quote, services, industries, leadership, principles, contact |
+| `pl/index.html` | Polish version of the same page (served at `/pl/`); the EN / PL switch in the header links the two |
 | `styles.css` | Design tokens and layout; responsive at 960px and 640px; respects `prefers-reduced-motion` |
 | `script.js` | Header colour switching, scroll reveals, services accordion, stat count-up |
 | `assets/` | Logo, favicon, founder portrait |
