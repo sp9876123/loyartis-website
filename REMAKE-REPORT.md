@@ -1,10 +1,3 @@
-# Remake report: crosswalk.cl/en → loyartis-website
-
-**Status: REMAKE COMPLETE** (2026-12-16)
-
-## What "remake" meant here
-
-The target repo (github.com/sp9876123/loyartis-website) was empty. The site was rebuilt from scratch for Loyartis, following crosswalk.cl/en's **structure, layout system and interaction style**, while keeping **Loyartis's own brand and copy**. No Crosswalk text, imagery, logo or illustrations were copied; all line-art SVGs are original.
 
 ## Structure mapping
 
